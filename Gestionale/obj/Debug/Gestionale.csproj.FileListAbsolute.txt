@@ -1,0 +1,24 @@
+C:\Users\lucat\Desktop\Gestionale\Gestionale.exe.config
+C:\Users\lucat\Desktop\Gestionale\Gestionale.exe
+C:\Users\lucat\Desktop\Gestionale\Gestionale.pdb
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.gestisci.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.loading.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.login.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.logoutclose.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.Messaggio.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.promemoria.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.Properties.Resources.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.selezionaicona.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.settings.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.csproj.GenerateResource.cache
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.csproj.CopyComplete
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.exe
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.pdb
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.exe.config
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.TrustInfo.xml
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.exe.manifest
+C:\Users\lucat\Desktop\Gestionale\Gestionale.exe.manifest
+C:\Users\lucat\Desktop\Gestionale\Gestionale.application
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.application
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.Form3.resources
+C:\Users\lucat\OneDrive\Documenti\Visual Studio\Projects\Gestionale\Gestionale\obj\Debug\Gestionale.csprojAssemblyReference.cache
